@@ -1,4 +1,3 @@
-# Known issues
 
 ## boost_thread-mt error during cmake
 
