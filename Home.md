@@ -1,4 +1,4 @@
-[Installing Kernel Hive dependencies](installing_kernel_hive_dependencies)
+[Installing KernelHive dependencies](installing_kernelhive_dependencies)
 
 [Known Issues](known_issues)
 
